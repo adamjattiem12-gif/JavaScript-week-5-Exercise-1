@@ -1,0 +1,146 @@
+/* Global reset and magical background */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Title styling */
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  background: linear-gradient(135deg, #ffd89b, #c7e9fb);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+  letter-spacing: 2px;
+}
+
+/* Spell area - where magic appears */
+#spellArea {
+  background-color: #fef5e7;
+  border-radius: 30px;
+  padding: 40px 20px;
+  margin: 20px 0;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  min-width: 300px;
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease, transform 0.2s;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3), inset 0 1px 2px rgba(255,255,255,0.8);
+  border: 2px solid #f3cf7a;
+  font-family: 'Courier New', monospace;
+  word-break: break-word;
+}
+
+/* Ingredients list container */
+#ingredientsList {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 30px 0;
+  padding: 0;
+}
+
+#ingredientsList li {
+  background: #2b1e2f;
+  color: #fbe9c3;
+  padding: 10px 24px;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  box-shadow: 0 5px 0 #15101a;
+  transition: transform 0.1s ease;
+  border: 1px solid #f3c26b;
+}
+
+#ingredientsList li:hover {
+  transform: translateY(-3px);
+  background: #3d2a44;
+}
+
+/* Buttons styling */
+button {
+  background: #7b3f00;
+  border: none;
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 40px;
+  color: #ffefcf;
+  cursor: pointer;
+  transition: 0.1s linear;
+  box-shadow: 0 6px 0 #3a1f00;
+  margin: 10px 15px;
+  font-family: inherit;
+}
+
+button:active {
+  transform: translateY(3px);
+  box-shadow: 0 3px 0 #3a1f00;
+}
+
+/* Different color for reset button */
+#resetButton {
+  background: #2a3b4c;
+  box-shadow: 0 6px 0 #0f1a24;
+}
+
+#resetButton:active {
+  transform: translateY(3px);
+  box-shadow: 0 3px 0 #0f1a24;
+}
+
+/* Disabled state for generate button during countdown */
+#generateButton:disabled {
+  background: #a06b42;
+  opacity: 0.7;
+  transform: none;
+  cursor: not-allowed;
+  box-shadow: 0 6px 0 #3a1f00;
+}
+
+/* Optional: container for buttons to center them */
+body {
+  text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 550px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+  #spellArea {
+    font-size: 1.3rem;
+    padding: 30px 15px;
+    min-height: 120px;
+  }
+  button {
+    padding: 8px 20px;
+    font-size: 1rem;
+    margin: 8px 10px;
+  }
+  #ingredientsList li {
+    padding: 6px 18px;
+    font-size: 0.9rem;
+  }
+}
