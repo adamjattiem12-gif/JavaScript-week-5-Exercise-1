@@ -1,4 +1,4 @@
-git add const spellArea = document.getElementById("spellArea");
+const spellArea = document.getElementById("spellArea");
 const generateButton = document.getElementById("generateButton");
 const resetButton = document.getElementById("resetButton");
 const ingredientsList = document.getElementById("ingredientsList");
